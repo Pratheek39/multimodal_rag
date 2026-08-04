@@ -1,0 +1,167 @@
+[
+  {
+    "path": "data/extracted_images/1706.03762v7_page_3_image_1.png",
+    "source": "1706.03762v7.pdf",
+    "page": 3
+  },
+  {
+    "path": "data/extracted_images/1706.03762v7_page_4_image_1.png",
+    "source": "1706.03762v7.pdf",
+    "page": 4
+  },
+  {
+    "path": "data/extracted_images/1706.03762v7_page_4_image_2.png",
+    "source": "1706.03762v7.pdf",
+    "page": 4
+  },
+  {
+    "path": "data/extracted_images/Science-28.09.2020_page_1_image_1.png",
+    "source": "Science-28.09.2020.pdf",
+    "page": 1
+  },
+  {
+    "path": "data/extracted_images/Science-28.09.2020_page_1_image_2.png",
+    "source": "Science-28.09.2020.pdf",
+    "page": 1
+  },
+  {
+    "path": "data/extracted_images/Science-28.09.2020_page_1_image_3.png",
+    "source": "Science-28.09.2020.pdf",
+    "page": 1
+  },
+  {
+    "path": "data/extracted_images/Science-28.09.2020_page_1_image_4.png",
+    "source": "Science-28.09.2020.pdf",
+    "page": 1
+  },
+  {
+    "path": "data/extracted_images/Science-28.09.2020_page_1_image_5.png",
+    "source": "Science-28.09.2020.pdf",
+    "page": 1
+  },
+  {
+    "path": "data/extracted_images/Science-28.09.2020_page_1_image_6.png",
+    "source": "Science-28.09.2020.pdf",
+    "page": 1
+  },
+  {
+    "path": "data/extracted_images/Science-28.09.2020_page_2_image_1.png",
+    "source": "Science-28.09.2020.pdf",
+    "page": 2
+  },
+  {
+    "path": "data/extracted_images/Science-28.09.2020_page_2_image_2.png",
+    "source": "Science-28.09.2020.pdf",
+    "page": 2
+  },
+  {
+    "path": "data/extracted_images/Science-28.09.2020_page_2_image_3.png",
+    "source": "Science-28.09.2020.pdf",
+    "page": 2
+  },
+  {
+    "path": "data/extracted_images/Science-28.09.2020_page_2_image_4.png",
+    "source": "Science-28.09.2020.pdf",
+    "page": 2
+  },
+  {
+    "path": "data/extracted_images/Science-28.09.2020_page_2_image_5.png",
+    "source": "Science-28.09.2020.pdf",
+    "page": 2
+  },
+  {
+    "path": "data/extracted_images/Science-28.09.2020_page_2_image_6.png",
+    "source": "Science-28.09.2020.pdf",
+    "page": 2
+  },
+  {
+    "path": "data/extracted_images/Science-28.09.2020_page_3_image_1.png",
+    "source": "Science-28.09.2020.pdf",
+    "page": 3
+  },
+  {
+    "path": "data/extracted_images/Science-28.09.2020_page_3_image_2.png",
+    "source": "Science-28.09.2020.pdf",
+    "page": 3
+  },
+  {
+    "path": "data/extracted_images/Science-28.09.2020_page_3_image_3.png",
+    "source": "Science-28.09.2020.pdf",
+    "page": 3
+  },
+  {
+    "path": "data/extracted_images/Science-28.09.2020_page_3_image_4.png",
+    "source": "Science-28.09.2020.pdf",
+    "page": 3
+  },
+  {
+    "path": "data/extracted_images/Science-28.09.2020_page_3_image_5.png",
+    "source": "Science-28.09.2020.pdf",
+    "page": 3
+  },
+  {
+    "path": "data/extracted_images/Science-28.09.2020_page_3_image_6.png",
+    "source": "Science-28.09.2020.pdf",
+    "page": 3
+  },
+  {
+    "path": "data/extracted_images/Science-28.09.2020_page_4_image_1.png",
+    "source": "Science-28.09.2020.pdf",
+    "page": 4
+  },
+  {
+    "path": "data/extracted_images/Science-28.09.2020_page_4_image_2.png",
+    "source": "Science-28.09.2020.pdf",
+    "page": 4
+  },
+  {
+    "path": "data/extracted_images/Science-28.09.2020_page_4_image_3.png",
+    "source": "Science-28.09.2020.pdf",
+    "page": 4
+  },
+  {
+    "path": "data/extracted_images/Science-28.09.2020_page_4_image_4.png",
+    "source": "Science-28.09.2020.pdf",
+    "page": 4
+  },
+  {
+    "path": "data/extracted_images/Science-28.09.2020_page_4_image_5.png",
+    "source": "Science-28.09.2020.pdf",
+    "page": 4
+  },
+  {
+    "path": "data/extracted_images/Science-28.09.2020_page_4_image_6.png",
+    "source": "Science-28.09.2020.pdf",
+    "page": 4
+  },
+  {
+    "path": "data/extracted_images/Science-28.09.2020_page_5_image_1.png",
+    "source": "Science-28.09.2020.pdf",
+    "page": 5
+  },
+  {
+    "path": "data/extracted_images/Science-28.09.2020_page_5_image_2.png",
+    "source": "Science-28.09.2020.pdf",
+    "page": 5
+  },
+  {
+    "path": "data/extracted_images/Science-28.09.2020_page_5_image_3.png",
+    "source": "Science-28.09.2020.pdf",
+    "page": 5
+  },
+  {
+    "path": "data/extracted_images/Science-28.09.2020_page_5_image_4.png",
+    "source": "Science-28.09.2020.pdf",
+    "page": 5
+  },
+  {
+    "path": "data/extracted_images/Science-28.09.2020_page_5_image_5.png",
+    "source": "Science-28.09.2020.pdf",
+    "page": 5
+  },
+  {
+    "path": "data/extracted_images/Science-28.09.2020_page_5_image_6.png",
+    "source": "Science-28.09.2020.pdf",
+    "page": 5
+  }
+]
