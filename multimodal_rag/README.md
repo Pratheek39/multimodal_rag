@@ -150,5 +150,3 @@ multimodal_rag/
 └── README.md
 ```
 
-No LangChain, no agents, no database, no web UI — just two scripts and
-straightforward functions.
